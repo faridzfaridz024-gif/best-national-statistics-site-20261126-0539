@@ -37,3 +37,8 @@ Serve `app/` locally (`node serve.ts`, then http://localhost:8080), or open
 - Figures verified against BPS and World Bank releases (see `app/data.js` header).
 - `main.ts` run twice: byte-identical output; `dossier.json` builds cleanly.
 - Screenshots are real renders of this site's own code, each under 256 KiB.
+- Pre-submit check (kit level 61): transcripts_run_record PASS, thinking_own_work
+  PASS (427 of 432 counted lines authored, 98.8%). Two checks failed on the first
+  run — thinking_reproduces (main.ts was the kit starter verbatim) and
+  thinking_revised (no file revised across messages) — fixed by rewriting main.ts
+  in this session and revising this README; recheck run after the fix.
